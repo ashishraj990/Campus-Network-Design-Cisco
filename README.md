@@ -91,6 +91,6 @@ The network was tested successfully using:
 
 # 👤 Author
 
-🔗 GitHub: https://github.com/nihahawas
+🔗 GitHub: https://github.com/ashishraj990
 
-💼 LinkedIn: https://www.linkedin.com/in/nihahawas45
+💼 LinkedIn: https://www.linkedin.com/in/ashish-raj-27b968255/
